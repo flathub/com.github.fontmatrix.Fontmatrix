@@ -1,7 +1,7 @@
 {
     "id": "com.github.fontmatrix.Fontmatrix",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.11",
+    "runtime-version": "6.12",
     "sdk": "org.kde.Sdk",
     "rename-icon": "fontmatrix",
     "command": "fontmatrix",
@@ -33,8 +33,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/podofo/podofo/archive/refs/tags/1.1.2.tar.gz",
-                    "sha256": "d6ffe6fc173ac6d6e5b00f5cb9db01990cab1bdf7cc03bdeffce3013bc9ec63a",
+                    "url": "https://github.com/podofo/podofo/archive/refs/tags/1.1.3.tar.gz",
+                    "sha256": "9fe13b87148cd9691dc7f5b40dca9ce789576c131fe65e90a09e163a4fb25c31",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10527,
@@ -54,8 +54,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/fontmatrix/fontmatrix.git",
-                    "tag": "v1.0.1",
-                    "commit": "72193ac819096bc26aef15336572991da54cdbad",
+                    "tag": "v1.0.2",
+                    "commit": "e18c5f3c9d885263b89196dd8f55459a19e8c1be",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
