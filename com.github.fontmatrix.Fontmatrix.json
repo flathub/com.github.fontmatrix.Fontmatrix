@@ -54,8 +54,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/fontmatrix/fontmatrix.git",
-                    "tag": "v1.0.2",
-                    "commit": "e18c5f3c9d885263b89196dd8f55459a19e8c1be",
+                    "tag": "v1.1.0",
+                    "commit": "972e692b90f86d22ac78112b6a7c42c168ba719e",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
